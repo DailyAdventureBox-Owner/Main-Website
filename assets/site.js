@@ -15,21 +15,32 @@
   onScroll();
   var burger = d.getElementById('navBurger');
   if (burger && mobile) {
-    burger.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
+    if (!mobile.id) mobile.id = 'navMobileMenu';
+    burger.setAttribute('aria-controls', mobile.id);
+    burger.setAttribute('aria-expanded', 'false');
+    var setOpen = function (open) {
+      nav.classList.toggle('open', open);
       mobile.classList.toggle('open', open);
       d.body.style.overflow = open ? 'hidden' : '';
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    burger.addEventListener('click', function () {
+      var open = !nav.classList.contains('open');
+      setOpen(open);
+      if (open) { var first = mobile.querySelector('a'); if (first) first.focus(); }
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); burger.focus(); }
     });
     mobile.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () {
-        nav.classList.remove('open'); mobile.classList.remove('open'); d.body.style.overflow = '';
-      });
+      a.addEventListener('click', function () { setOpen(false); });
     });
   }
   var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   d.querySelectorAll('.nav-links a[href], .nav-mobile a[href]').forEach(function (a) {
     var href = (a.getAttribute('href') || '').split('#')[0].split('/').pop().toLowerCase();
-    if (href && href === here) a.classList.add('active');
+    if (href && href === here) { a.classList.add('active'); a.setAttribute('aria-current', 'page'); }
   });
 
   /* ---- Smooth in-page anchors (inside the iframe, scroll this document) ---- */

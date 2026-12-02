@@ -6,6 +6,7 @@
 :root {
   --green: #74B93F;
   --green-deep: #4F8F2A;
+  --green-text: #3A7420; /* brand green dark enough for text on white and sand (5:1 or more) */
   --green-glow: rgba(116,185,63,0.35);
   --sky: #5BBDD4;
   --sky-deep: #2E8FA8;
@@ -70,7 +71,7 @@ button { font: inherit; }
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--green);
+  color: var(--green-text);
   margin: 0 0 16px;
   display: inline-flex;
   align-items: center;
@@ -85,8 +86,12 @@ button { font: inherit; }
 .dark .eyebrow { color: var(--sun); }
 p { margin: 0 0 1em; }
 p:last-child { margin-bottom: 0; }
-.accent { color: var(--green); }
-.accent-sky { color: var(--sky); }
+.accent { color: var(--green-text); }
+.accent-sky { color: var(--sky-deep); }
+/* On dark sections and photo heroes the bright brand colors already read well. */
+.dark .accent, .hero .accent, .page-hero .accent { color: var(--green); }
+.dark .accent-sky, .hero .accent-sky, .page-hero .accent-sky { color: var(--sky); }
+.hero .eyebrow, .page-hero .eyebrow { color: var(--green); }
 .accent-sun { color: var(--sun); }
 .outline-text { -webkit-text-stroke: 1.5px rgba(255,255,255,0.55); color: transparent; }
 
@@ -335,7 +340,7 @@ p:last-child { margin-bottom: 0; }
 .phone-screen .screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
 .phone-screen .screen .ui { position: relative; z-index: 2; }
 .phone-screen .screen .ui .pill { display: inline-block; font-family: var(--font-label); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: var(--green); margin-bottom: 10px; }
-.phone-screen .screen .ui h4 { font-family: var(--font-display); font-size: 30px; margin: 0 0 6px; line-height: 1; }
+.phone-screen .screen .ui h3, .phone-screen .screen .ui h4 { font-family: var(--font-display); font-size: 30px; margin: 0 0 6px; line-height: 1; }
 .phone-screen .screen .ui p { font-size: 12px; color: rgba(255,255,255,0.75); margin: 0 0 14px; }
 .phone-screen .screen .ui .fake-btn { background: #fff; color: var(--ink); border-radius: 12px; padding: 12px; text-align: center; font-family: var(--font-label); font-weight: 700; font-size: 12px; letter-spacing: .06em; }
 .phone-screen .screen .ui .fake-btn.green { background: var(--green); color: #fff; }
@@ -400,7 +405,7 @@ p:last-child { margin-bottom: 0; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
 .footer-brand img { height: 64px; width: 64px; object-fit: contain; background: #fff; border-radius: 16px; padding: 4px; margin-bottom: 18px; }
 .footer-brand p { font-size: 14px; max-width: 34ch; }
-.footer h4 { font-family: var(--font-label); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #fff; margin: 0 0 18px; }
+.footer h3, .footer h4 { font-family: var(--font-label); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #fff; margin: 0 0 18px; }
 .footer-col a { display: block; font-size: 14px; padding: 6px 0; color: rgba(255,255,255,0.72); transition: color .3s, transform .3s var(--ease-out); }
 .footer-col a:hover { color: #fff; transform: translateX(4px); }
 .footer-col .plain { color: #fff; font-weight: 600; }
