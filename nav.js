@@ -113,7 +113,8 @@
     var burger = document.querySelector('.nav-hamburger');
     var links = document.querySelector('.nav-links');
     if (burger && links) {
-      burger.addEventListener('click', function() { links.classList.toggle('show'); });
+      burger.setAttribute('aria-expanded', 'false');
+      burger.addEventListener('click', function() { var open = links.classList.toggle('show'); burger.setAttribute('aria-expanded', open ? 'true' : 'false'); });
     }
   }
 
