@@ -154,7 +154,7 @@
       'ad-opportunities.html': 'https://www.dailyadventurebox.com/partnership-advertismentopportunities',
       'gear.html': 'https://www.dailyadventurebox.com/gear',
       'story.html': 'https://www.dailyadventurebox.com/our-story',
-      'locations.html': 'https://www.dailyadventurebox.com/host-a-locker',
+      'locations.html': 'https://www.dailyadventurebox.com/host-or-purchase-a-dab',
       'credits.html': 'https://www.dailyadventurebox.com/credits',
       'accessibility.html': 'https://www.dailyadventurebox.com/accessibility',
       'delete-account.html': 'https://www.dailyadventurebox.com/delete-account'
