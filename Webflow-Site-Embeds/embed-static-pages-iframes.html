@@ -69,7 +69,7 @@ window.addEventListener('message',function(e){
 <iframe id="dab-frame-accessibility" src="https://dailyadventurebox-owner.github.io/Main-Website/accessibility.html" style="width:100%;height:100vh;border:none;display:block;" title="ADA Accessibility and Questions"></iframe>
 <script>
 window.addEventListener('message',function(e){
-  if(e && e.data && typeof e.data.dabIframeHeight==='number'){
+  if(e && e.origin==='https://dailyadventurebox-owner.github.io' && e.data && typeof e.data.dabIframeHeight==='number'){
     var f=document.getElementById('dab-frame-accessibility');
     if(f) f.style.height=e.data.dabIframeHeight+'px';
   }
