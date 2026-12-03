@@ -149,10 +149,15 @@
   var framed = false; try { framed = w.self !== w.top; } catch (e) { framed = true; }
   if (framed) {
     var routes = {
-      /* Pages with their own Webflow route open at the top level; the rest load inside this frame
-         until /gear, /host-a-locker and /our-story exist on Webflow. */
+      /* Pages with their own Webflow route open at the top level. */
       'index.html': 'https://www.dailyadventurebox.com/',
-      'ad-opportunities.html': 'https://www.dailyadventurebox.com/partnership-advertismentopportunities'
+      'ad-opportunities.html': 'https://www.dailyadventurebox.com/partnership-advertismentopportunities',
+      'gear.html': 'https://www.dailyadventurebox.com/gear',
+      'story.html': 'https://www.dailyadventurebox.com/our-story',
+      'locations.html': 'https://www.dailyadventurebox.com/host-a-locker',
+      'credits.html': 'https://www.dailyadventurebox.com/credits',
+      'accessibility.html': 'https://www.dailyadventurebox.com/accessibility',
+      'delete-account.html': 'https://www.dailyadventurebox.com/delete-account'
     };
     d.querySelectorAll('a[href]').forEach(function (a) {
       var href = a.getAttribute('href');

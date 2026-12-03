@@ -286,5 +286,18 @@
 </footer>
 <script src="assets/site.js"></script>
 <script src="assets/notice.js"></script>
+<script>
+(function(){
+  function postHeight(){
+    if(window.parent!==window){
+      window.parent.postMessage({dabIframeHeight:document.documentElement.scrollHeight},'*');
+    }
+  }
+  window.addEventListener('load',postHeight);
+  window.addEventListener('resize',postHeight);
+  if(window.ResizeObserver){new ResizeObserver(postHeight).observe(document.body);}
+  else{setInterval(postHeight,500);}
+})();
+</script>
 </body>
 </html>
