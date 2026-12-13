@@ -3,6 +3,12 @@
   'use strict';
   var d = document, w = window;
   var reduced = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var framed = false; try { framed = w.self !== w.top; } catch (e) { framed = true; }
+  /* Pages marked data-fit-frame sit in a frame that grows to fit them, so the visitor
+     scrolls the outer page and scroll and viewport effects never fire: show everything at once. */
+  var me = d.currentScript;
+  var fitFrame = framed && !!me && me.hasAttribute('data-fit-frame');
+  if (fitFrame) d.documentElement.classList.add('in-frame');
 
   /* ---- Nav: scrolled state, mobile menu, active link ---- */
   var nav = d.getElementById('nav');
@@ -61,7 +67,7 @@
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }) : null;
   d.querySelectorAll('[data-reveal], [data-stagger]').forEach(function (el) {
-    if (io) io.observe(el); else el.classList.add('in');
+    if (io && !fitFrame) io.observe(el); else el.classList.add('in');
   });
 
   /* ---- Pinned "how it works": light the step + swap the phone screen ---- */
@@ -93,7 +99,7 @@
         wd.classList.toggle('lit', r.top < mid);
       });
     };
-    if (reduced) words.forEach(function (wd) { wd.classList.add('lit'); });
+    if (reduced || fitFrame) words.forEach(function (wd) { wd.classList.add('lit'); });
     else { w.addEventListener('scroll', lit, { passive: true }); lit(); }
   }
 
@@ -116,7 +122,7 @@
 
   /* ---- Parallax on elements with data-parallax (speed factor) ---- */
   var px = d.querySelectorAll('[data-parallax]');
-  if (px.length && !reduced) {
+  if (px.length && !reduced && !fitFrame) {
     var par = function () {
       px.forEach(function (el) {
         var sp = parseFloat(el.getAttribute('data-parallax')) || 0.2;
@@ -146,7 +152,6 @@
   } else if (hv) { hv.parentNode.removeChild(hv); }
 
   /* ---- Framed on dailyadventurebox.com: send page links to the parent site's routes ---- */
-  var framed = false; try { framed = w.self !== w.top; } catch (e) { framed = true; }
   if (framed) {
     var routes = {
       /* Pages with their own Webflow route open at the top level. */
