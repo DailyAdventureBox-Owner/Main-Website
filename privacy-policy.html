@@ -49,8 +49,8 @@
   <div class="doc-subtitle">Daily Adventure Box, Inc.</div>
   <div class="doc-meta">
     <span>Document ID: DAB-PP-2026-02</span>
-    <span>Version: 3.0</span>
-    <span>Last Updated: July 2026</span>
+    <span>Version: 3.2</span>
+    <span>Last updated: December 27, 2026</span>
   </div>
 </div>
 
@@ -62,9 +62,12 @@
 
 <h3>a. Information You Provide</h3>
 <ul>
-  <li>Name, email address, phone number</li>
-  <li>Account credentials (password, social login tokens via Google, Apple, or Facebook)</li>
-  <li>Digital signatures and NDA/agreement acceptance records (Fund Adventure Portal)</li>
+  <li>Name, email address, phone number, and date of birth (renters must be 18 or older)</li>
+  <li>Account credentials (password, or sign-in through Google or Apple)</li>
+  <li>Optional profile details you choose to add: age, sex, height and weight</li>
+  <li>Photos you take in the app of the gear when you pick it up and return it, and of any damage you report</li>
+  <li>Digital signatures and agreement acceptance records: the terms, rental statements and releases you accept or sign in the app (these can include your typed name, the time, and the device and network address used), and the NDAs and agreements you accept in the Fund Adventure Portal. Some older accounts also have a parent's or guardian's name on file</li>
+  <li>If you work with us as a contractor: your home address, and photos of your insurance, workers' compensation and license documents</li>
   <li>Support inquiries, correspondence, and feedback</li>
   <li>Marketing preferences and communication opt-in/opt-out status</li>
 </ul>
@@ -72,30 +75,43 @@
 <h3>b. Information Collected Automatically</h3>
 <ul>
   <li>IP address, device ID, device type, operating system version, browser type</li>
-  <li>App usage data, session duration, feature interaction, screen views</li>
+  <li>App use: when the app is opened and for how long (see Section 1.h), and the requests it sends to our servers when you use a feature</li>
   <li>Rental activity (items rented, duration, return status, damage reports)</li>
   <li>Fund Adventure Portal activity (Boxes purchased, transaction history, refund requests, account balance, compliance acknowledgments)</li>
-  <li>Engagement metrics via analytics tools</li>
+  <li>Locker door records: when a locker door is opened or checked and, if it does not open, technical details such as your phone's Bluetooth state, operating system and app version</li>
+  <li>Visit statistics for our website's home page (see Section 8)</li>
 </ul>
 
 <h3>c. Location Data</h3>
-<p>We collect precise geolocation data <strong>only with your explicit permission</strong> to locate nearby DAB lockers and provide location-based services. You may revoke permission at any time through your device settings.</p>
+<p>We use your phone's precise location <strong>only with your explicit permission</strong>, to show where you are on the map and find DAB lockers near you. For customers, the app does not send your exact position to our servers; it sends only the map area shown on your screen. The map itself is provided by Google Maps (see Section 3). If you work with us as a contractor, the app sends your position when you check in at a job so we can confirm you are on site. On Android 11 and older, the phone also requires the Location permission before the app can find a locker over Bluetooth; the app does not collect your location for this. The app does not use your location in the background. You may revoke permission at any time through your device settings.</p>
 
 <h3>d. Payment Data</h3>
 <p>Payment processing is handled exclusively by <strong>Stripe, Inc.</strong>, a PCI DSS Level 1 compliant processor. We do not store full credit card numbers, CVV codes, or bank account details. We receive payment metadata (last 4 digits, card type, expiration) and transaction records from Stripe.</p>
 
 <h3>e. Retail, Storage, and Electronics Rental Transaction Data</h3>
-<p>Where you purchase Retail Goods, use a Storage-Only Locker, or rent Electronics (as those terms are defined in our General Terms and Conditions), we additionally collect: the item(s) purchased or rented and purchase/rental price; storage duration and locker location; and, for Electronics rentals, the make/model of the device rented and any pre-authorization hold amount tied to the device's replacement value. We do not access, copy, or retain any personal data, save files, or account credentials you may leave on a rented Electronics device — see Section 7 for how that data is handled.</p>
+<p>Where you purchase Retail Goods, use a Storage-Only Locker, or rent Electronics (as those terms are defined in our General Terms and Conditions), we additionally collect: the item(s) purchased or rented and purchase/rental price; storage duration and locker location; and, for Electronics rentals, the make/model of the device rented and any pre-authorization hold amount tied to the device's replacement value; and, if you have an item shipped to you, the recipient's name, shipping address and phone number (if you give one), which we share with the supplier or carrier that delivers it. We do not access, copy, or retain any personal data, save files, or account credentials you may leave on a rented Electronics device — see Section 7 for how that data is handled.</p>
 
 <h3>f. Text Messages (SMS)</h3>
 <p>When you give Daily Adventure Box your mobile number in our app, we use it to send you one-time sign-in codes and notices about rentals you start, such as receipt links and return-time reminders. We collect your phone number, the messages we send you, and your opt-in and opt-out choices, and we use them only to provide these messages and our rental service. <strong>We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.</strong> Our text messages are sent through our messaging provider, Twilio Inc., only to deliver them to you. Message frequency varies. Message and data rates may apply. You can opt out at any time by replying STOP; reply HELP for help, or contact support@dailyadventurebox.com or (844) 467-4099. See the SMS Terms in our <a href="https://www.dailyadventurebox.com/terms-and-conditions">Terms and Conditions</a>.</p>
+
+<h3>g. Identity Verification (Stripe Identity)</h3>
+<p>To rent certain gear (currently kayaks, paddle boards and surfboards), we ask you to verify your identity. The check is run by <strong>Stripe Identity</strong>, a service of Stripe, Inc.: you photograph your government-issued photo ID with your phone's camera, and Stripe checks it. We do not ask for a selfie and we do not use face matching. DAB receives and keeps only the result of the check (for example, verified or not verified), when it happened, and Stripe's reference number for it. Your ID images and the details on your ID are held by Stripe under Stripe's privacy policy. For this gear you also watch a safety video, played by YouTube (a Google service). We keep a record that you watched it, and when.</p>
+
+<h3>h. Crash Reports</h3>
+<p>If the app crashes or hits an unexpected error, it sends a crash report to our error-monitoring provider, <strong>Sentry</strong> (Functional Software, Inc.). The app also tells Sentry when it is opened, how long it is used and whether it closed because of a crash, with the app version and a random number for that installation, which is not connected to your name or account. A crash report contains technical details such as the error, the app version, and the phone model and operating system. Reports are not linked to your name or account: the app sends no account details, is set up to remove email addresses, phone numbers and sign-in or payment tokens before a report leaves your phone, and does not send screenshots. Crash reports are stored in the United States.</p>
+
+<h3>i. Push Notifications</h3>
+<p>Your phone gives the app a push token (an identifier for sending notifications to your device) through <strong>Firebase Cloud Messaging</strong>, a Google service, whether or not you allow notifications. When you sign in, we store the token with your account and use it only to send you notifications about your account, such as replies to your support requests (and, for contractors, job and payout updates). You can turn notifications off in your phone's settings at any time.</p>
+
+<h3>j. Age Check</h3>
+<p>When you create an account, or before you pay, the app may ask Apple or Google whether you are 18 or older. Apple or Google may ask you first. The app uses the answer only for this check, does not send it to us, and does not keep it after you close the app.</p>
 
 <h2>2. How We Use Your Data</h2>
 <ul>
   <li><strong>Service Delivery:</strong> Facilitate rentals, purchases, storage transactions, process payments, manage accounts, operate the Fund Adventure Portal, and provide customer support.</li>
   <li><strong>Security &amp; Enforcement:</strong> Monitor rental behavior, enforce terms of use, assess equipment damages, detect fraud, and prevent unauthorized access. We may suspend or blacklist accounts for repeated damage, misuse, theft, or noncompliance.</li>
   <li><strong>Operational Improvement:</strong> Analyze usage patterns to improve Services, optimize locations, and enhance user experience.</li>
-  <li><strong>Communications:</strong> Send transactional notifications (rental confirmations, refund status, buyback updates) and optional marketing emails (opt-out available at any time).</li>
+  <li><strong>Communications:</strong> Send service messages (such as sign-in codes, payment receipts, account notices, refund updates and replies from support) and optional marketing emails (opt-out available at any time).</li>
   <li><strong>Legal Compliance:</strong> Comply with applicable laws, regulations, legal processes, and government requests.</li>
   <li><strong>Payment Recovery:</strong> Share limited account/rental data with Stripe for security deposits, authorization holds, and equipment recovery in cases of damage, loss, or theft.</li>
 </ul>
@@ -106,18 +122,27 @@
 <strong>We do not sell your personal data.</strong> We do not share personal data for cross-context behavioral advertising.
 </div>
 
-<p>We share limited data with the following service providers under strict confidentiality agreements and data processing addenda:</p>
+<p>We share limited data with the following service providers. Their data processing terms or their own privacy policies apply:</p>
 
 <div class="table-wrap">
 <table>
   <thead><tr><th>Provider</th><th>Purpose</th><th>Data Shared</th></tr></thead>
   <tbody>
-    <tr><td><strong>Stripe, Inc.</strong></td><td>Payment processing</td><td>Name, email, payment method, transaction amounts</td></tr>
-    <tr><td><strong>Amazon Web Services, Inc. (AWS)</strong></td><td>Cloud hosting, database storage, file storage, and transactional email for the rental App/account system</td><td>Account data, rental/order records, uploaded photos, email delivery metadata</td></tr>
-    <tr><td><strong>Twilio Inc.</strong></td><td>SMS delivery for one-time sign-in codes and rental notices (receipt links, return reminders)</td><td>Phone number, message content, opt-in/opt-out status</td></tr>
+    <tr><td><strong>Stripe, Inc.</strong></td><td>Payment processing</td><td>Name, email, date of birth (if on file), DAB account number, rental details, payment method, transaction amounts</td></tr>
+    <tr><td><strong>Stripe, Inc. (Stripe Identity)</strong></td><td>Identity verification for certain gear</td><td>The ID photos and details you give Stripe; DAB receives only the result</td></tr>
+    <tr><td><strong>Amazon Web Services, Inc. (AWS)</strong></td><td>Cloud hosting, database storage, file storage, and backup email delivery for the rental App/account system</td><td>Account data, rental/order records, uploaded photos, email delivery metadata</td></tr>
+    <tr><td><strong>Google LLC (Gmail)</strong></td><td>Sending our emails, and receiving the emails you send us</td><td>Name, email address, message content</td></tr>
+    <tr><td><strong>Slack Technologies, LLC</strong></td><td>Alerts to our own staff, for example about problem reports, refund requests, feedback, purchases and support messages</td><td>Name, email, DAB account number, what you write to us, rental details, photos of the gear</td></tr>
+    <tr><td><strong>Our phone service provider</strong></td><td>Support calls and texts</td><td>Phone number, call records, text messages</td></tr>
+    <tr><td><strong>Functional Software, Inc. (Sentry)</strong></td><td>Crash, error and app-use reports from the app (Section 1.h)</td><td>Error details, when the app is opened and for how long, app version, phone model and operating system; not your name, email address or phone number; stored in the United States</td></tr>
+    <tr><td><strong>Google LLC (Google Maps)</strong></td><td>The map of lockers in the app</td><td>The map area on your screen and technical details such as your phone's network (IP) address</td></tr>
+    <tr><td><strong>Google LLC (YouTube)</strong></td><td>The safety video for certain gear, played in the app</td><td>Technical details such as your phone's network (IP) address</td></tr>
+    <tr><td><strong>Google LLC (Firebase Cloud Messaging)</strong></td><td>Push notifications</td><td>Device push token, notification content</td></tr>
+    <tr><td><strong>Twilio Inc.</strong></td><td>SMS delivery for one-time sign-in codes, account notices (for example, when your phone number is changed) and rental notices (receipt links, return reminders)</td><td>Phone number, message content, opt-in/opt-out status</td></tr>
     <tr><td><strong>Google LLC</strong></td><td>Social login (Google Sign-In)</td><td>Auth tokens, name, email (as authorized by you)</td></tr>
     <tr><td><strong>Apple Inc.</strong></td><td>Social login (Sign in with Apple), optional</td><td>Auth tokens, name, email (as authorized by you)</td></tr>
-    <tr><td><strong>GitHub, Inc.</strong></td><td>Website hosting (static)</td><td>No personal data stored</td></tr>
+    <tr><td><strong>Google LLC (Google Analytics)</strong></td><td>Visit statistics for our website's home page</td><td>Cookie identifier, page address, browser and device type, approximate location</td></tr>
+    <tr><td><strong>Webflow, Inc.</strong> and <strong>GitHub, Inc.</strong></td><td>Website hosting, and the service-status file the app reads</td><td>Technical details of a visit, such as the network (IP) address; no account or rental data</td></tr>
   </tbody>
 </table>
 </div>
@@ -156,10 +181,10 @@
 <p>Contact support@dailyadventurebox.com to exercise any right. We respond within forty-five (45) days.</p>
 
 <h2>5. Mobile-Specific Permissions</h2>
-<p>Our app may request access to camera, location, storage, notifications, and Bluetooth. These are used solely for locker access, rental tracking, and user experience. You may modify permissions in device settings at any time. Denying permissions may limit certain features but will not prevent use of core rental services.</p>
+<p>Our app may request access to camera, location, notifications, and Bluetooth. These are used solely for locker access, rental tracking, and user experience. The camera is used to scan locker codes, take photos of the gear, photograph your ID for the check in Section 1.g and, if you choose to, scan a payment card; the app does not read your photo library. You may modify permissions in device settings at any time. Renting needs Bluetooth to open the locker and, on Android 11 and older, Location. Denying other permissions may limit certain features.</p>
 
 <h2>6. Biometric and On-Device Data</h2>
-<p><strong>6.1 Device Authentication (Face ID / Touch ID / Fingerprint).</strong> If you choose to use your device's built-in biometric authentication (such as Face ID, Touch ID, or Android fingerprint/face unlock) to sign in to the App, that biometric data is captured, processed, and stored entirely by your device's operating system. DAB never receives, transmits, stores, or has access to your raw biometric data (e.g., a facial scan or fingerprint image) — we receive only a confirmation from your device's OS that biometric authentication succeeded.</p>
+<p><strong>6.1 Device Authentication (Face ID / Touch ID / Fingerprint).</strong> The App has no face or fingerprint sign-in of its own. If Apple, Google or your password manager asks for your face or fingerprint while you sign in, your device handles it. DAB never receives, transmits, stores, or has access to your raw biometric data (e.g., a facial scan or fingerprint image).</p>
 <p><strong>6.2 AR/VR Devices (e.g., Apple Vision Pro).</strong> If you rent an AR/VR Electronics device, that device may use eye-tracking, hand-tracking, or spatial-mapping data to operate. This data is processed on-device by the device manufacturer's own operating system (e.g., Apple visionOS) and is not collected, transmitted to, or stored by DAB. Unlike a device you purchase and keep for your own personal use, DAB owns each AR/VR device and repeatedly redeploys the same physical unit to different renters; the on-device-only handling described above depends on the mandatory factory-reset/wipe of the device between renters required by General Terms Section 43.3, which is the control that prevents one renter's on-device eye-tracking, hand-tracking, or spatial-mapping data from persisting to the next renter. DAB's role is otherwise limited to the rental transaction itself; your interaction data within the device's operating system during your own rental is governed by the device manufacturer's own privacy policy, which you should review before use.</p>
 <p><strong>6.3</strong> DAB does not otherwise collect, use, or store biometric identifiers or biometric information as those terms are defined under applicable state biometric privacy laws (including the Illinois Biometric Information Privacy Act, 740 ILCS 14/1 et seq.).</p>
 
@@ -169,22 +194,23 @@
 <h2>8. Cookies &amp; Tracking Technologies</h2>
 <ul>
   <li><strong>Essential cookies:</strong> Authentication, session management, security (required).</li>
-  <li><strong>Analytics cookies:</strong> We do not currently use third-party analytics or tracking cookies. If this changes, we will update this Policy.</li>
+  <li><strong>Analytics cookies:</strong> The home page of our website uses Google Analytics, a service of Google LLC, to count visits and see how people find the site. It sets cookies in your browser and gives Google details such as the page address, your browser and device type, and your approximate location. We do not use analytics cookies in the app, but YouTube may use its own cookies when you play the safety video there. If this changes, we will update this Policy.</li>
   <li><strong>Preference cookies:</strong> Language, region, display preferences.</li>
 </ul>
 <p>We do not use advertising trackers or sell data to advertisers. Our Services do not currently respond to Do Not Track (DNT) browser signals, as no uniform standard exists.</p>
 
 <h2>9. Data Security</h2>
-<p>We implement industry-standard measures including: TLS/SSL encryption in transit; AES-256 encryption at rest (AWS KMS-managed) for our database and file storage; secure API communications; PCI DSS compliance via Stripe. No system is fully immune to threats, but we continuously monitor and test our infrastructure.</p>
+<p>We implement industry-standard measures including: TLS/SSL encryption in transit; AES-256 encryption at rest, with keys managed by AWS, for our database and file storage; secure API communications; PCI DSS compliance via Stripe. No system is fully immune to threats, but we continuously monitor and test our infrastructure.</p>
 
 <h2>10. Data Breach Notification</h2>
 <p>In the event of a data breach affecting your personal information, DAB will: (a) notify affected users via email within seventy-two (72) hours of confirming the breach, or as otherwise required by applicable state or federal law; (b) notify applicable state authorities as required; and (c) provide information about the breach scope, data affected, and steps taken to mitigate harm.</p>
 
 <h2>11. Data Retention</h2>
 <ul>
-  <li><strong>Account data:</strong> Retained while your account is active. Deleted or anonymized within 30 days of account deletion, except as required by law.</li>
+  <li><strong>Account data:</strong> Retained while your account is active. Deleted or anonymized within 30 days of account deletion, except as described below and as required by law. Backup copies can last longer.</li>
   <li><strong>Transaction records &amp; digital signatures:</strong> Retained for seven (7) years for tax, legal, and compliance purposes.</li>
   <li><strong>Rental activity logs:</strong> Retained for three (3) years for dispute resolution and fraud prevention.</li>
+  <li><strong>Copies of the emails and app notifications we sent you, and alerts to our staff:</strong> Kept as long as we need them for customer support and disputes, also after your account is deleted. You can ask us to remove them.</li>
   <li><strong>Anonymized analytics:</strong> May be retained indefinitely.</li>
 </ul>
 
@@ -200,11 +226,16 @@
 <table>
   <thead><tr><th>Data Category</th><th>Collected?</th><th>Linked to You?</th><th>Used For</th></tr></thead>
   <tbody>
-    <tr><td>Contact Info (name, email, phone)</td><td>Yes</td><td>Yes</td><td>Account creation, service delivery</td></tr>
-    <tr><td>Location (precise, with permission)</td><td>Yes</td><td>Yes</td><td>Locker discovery, location-based service</td></tr>
+    <tr><td>Contact Info (name, email, phone, and a delivery address if you have an item shipped)</td><td>Yes</td><td>Yes</td><td>Account creation, service delivery</td></tr>
+    <tr><td>Date of birth and optional profile details (age, sex, height, weight)</td><td>Yes</td><td>Yes</td><td>Confirming you are 18 or older, your profile</td></tr>
+    <tr><td>What you write to us (support messages, problem reports, feedback)</td><td>Yes</td><td>Yes</td><td>Customer support, safety, service improvement</td></tr>
+    <tr><td>Location (precise, with permission)</td><td>Customers: used on your phone, not sent to us (Section 1.c). Contractors: yes, at job check-in</td><td>Contractors: yes</td><td>Showing lockers near you, contractor check-in</td></tr>
     <tr><td>Financial Info (payment metadata only, via Stripe)</td><td>Yes</td><td>Yes</td><td>Payment processing</td></tr>
     <tr><td>Usage Data (app interactions, rental history)</td><td>Yes</td><td>Yes</td><td>Service delivery, analytics, fraud prevention</td></tr>
-    <tr><td>Identifiers (device ID, account ID)</td><td>Yes</td><td>Yes</td><td>Authentication, security</td></tr>
+    <tr><td>Identifiers (device ID, account ID, push token)</td><td>Yes</td><td>Yes</td><td>Authentication, security, notifications</td></tr>
+    <tr><td>Diagnostics (crash, error and app-use reports, via Sentry)</td><td>Yes</td><td>No</td><td>App stability (Section 1.h)</td></tr>
+    <tr><td>Locker door records</td><td>Yes</td><td>Yes</td><td>Opening lockers, solving door problems</td></tr>
+    <tr><td>Identity check result (ID checked by Stripe Identity)</td><td>Yes (result only)</td><td>Yes</td><td>Unlocking certain gear (Section 1.g)</td></tr>
     <tr><td>Photos/Video (equipment condition, security)</td><td>Yes</td><td>Yes</td><td>Damage documentation, security, incident investigation</td></tr>
     <tr><td>Biometric Data</td><td>No (device-level only — see Section 6)</td><td>N/A</td><td>N/A — never transmitted to DAB</td></tr>
     <tr><td>Advertising Data</td><td>No</td><td>N/A</td><td>We do not use advertising trackers or sell data (Section 3, Section 8)</td></tr>
@@ -230,7 +261,7 @@
   <strong>Daily Adventure Box, Inc.</strong><br>
   2884 North Carolina Highway 210, Smithfield, NC 27577<br>
   support@dailyadventurebox.com &bull; www.dailyadventurebox.com<br>
-  <span style="font-size:10px;color:#767676;">DAB-PP-2026-02 &bull; Version 3.1 &bull; Last Updated November 2026 (SMS section added)</span>
+  <span style="font-size:10px;color:#767676;">DAB-PP-2026-02 &bull; Version 3.2 &bull; Last updated: December 27, 2026</span>
 </div>
 
 <script>
